@@ -1,0 +1,19 @@
+{
+  "name": "playwright-cucumber-starter",
+  "version": "1.0.0",
+  "description": "testing framework combining Playwright and Cucumber",
+  "main": "index.js",
+  "scripts": {
+    "cucumber": "cucumber-js --config config/cucumber.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.3.0",
+    "@playwright/test": "^1.50.1"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.1"
+  }
+}
